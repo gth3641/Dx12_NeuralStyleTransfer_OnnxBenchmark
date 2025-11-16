@@ -14,6 +14,9 @@ Fast Style Transfer, AdaIN, SANet, ReCoNet 4가지 모델을 **동일한 렌더�
 - ONNX Runtime + DirectML Execution Provider를 사용하여
 - 실시간 NST 모델 4종을 **동일 조건**에서 실행/비교하는 벤치마크 프로젝트입니다.
 
+![fig01](Samples/fig01.png)
+![NST Demo](Samples/combined_layout.gif)
+
 ### 주요 목적
 
 - 서로 다른 프레임워크·코드베이스에서 보고된 NST 성능을 **DirectML/DirectX 12 환경으로 통일**해서 비교
@@ -104,7 +107,4 @@ Fast Style Transfer, AdaIN, SANet, ReCoNet 4가지 모델을 **동일한 렌더�
   - DirectXMath 등 기본 DX12 관련 라이브러리
 
 ---
-
-## 6. 결과
-
 
